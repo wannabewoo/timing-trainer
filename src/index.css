@@ -1,0 +1,44 @@
+:root {
+  --bg: #0f1216;
+  --panel: #171c23;
+  --panel-2: #131820;
+  --line: #232b36;
+  --key: #1b222c;
+  --key-line: #2c3644;
+  --amber: #e8b45a;
+  --amber-dim: #7a6234;
+  --early: #5fa8d3;
+  --late: #e0705a;
+  --text: #dee4eb;
+  --muted: #8b95a3;
+  --mono: ui-monospace, 'Cascadia Mono', 'D2Coding', 'Nanum Gothic Coding', Consolas, monospace;
+
+  color-scheme: dark;
+  color: var(--text);
+  background: var(--bg);
+  font-family:
+    'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
