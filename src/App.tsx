@@ -10,7 +10,9 @@ import { KeyboardCanvas } from './render/KeyboardCanvas'
 import { NoteFallCanvas } from './render/NoteFallCanvas'
 import './App.css'
 
-const SAMPLE_COMBO_URL = '/combos/maplestory/blaster/sample-combo.json'
+// import.meta.env.BASE_URL (not a hardcoded leading "/") so this resolves correctly when the
+// app is deployed under a subpath, e.g. GitHub Pages project sites at /<repo>/.
+const SAMPLE_COMBO_URL = `${import.meta.env.BASE_URL}combos/maplestory/blaster/sample-combo.json`
 const SPEED_OPTIONS = [0.25, 0.5, 0.75, 1]
 
 export default function App() {
